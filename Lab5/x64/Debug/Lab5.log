@@ -1,0 +1,7 @@
+﻿  Source.cpp
+C:\Users\user\Desktop\Lab5\Lab5\Source.cpp(22,19): warning C4244: '+=': conversion from 'double' to '__int64', possible loss of data
+C:\Users\user\Desktop\Lab5\Lab5\Source.cpp(110,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  Source.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Lab5.vcxproj -> C:\Users\user\Desktop\Lab5\x64\Debug\Lab5.exe
